@@ -1,13 +1,12 @@
-# CASH JEWELLERS — BESPOKE FINE JEWELLERY FLAGSHIP
-**Cash Jewellers (@cash_jewellers) · Custom Made Jewellery · Appointments Only**
+# JEWELRY — BESPOKE FINE JEWELLERY FLAGSHIP
+**Jewelry · Custom Made Jewellery · Appointments Only**
 
-Official flagship digital experience for **Cash Jewellers** (`https://www.instagram.com/cash_jewellers/`). Custom Made Jewellery, Solid 14K & 18K Gold, VVS Diamonds, Cuban Chains, Custom Pendants, Grillz and Horology. Appointments Only.
+Official flagship digital experience for **Jewelry** (`https://www.instagram.com/cash_jewellers/`). Custom Made Jewellery, Solid 14K & 18K Gold, VVS Diamonds, Cuban Chains, Custom Pendants, Grillz and Horology. Appointments Only.
 
 ---
 
 ## 💎 Brand Specifications
-- **Brand Name**: Cash Jewellers (stylized as CASH JEWELLERS)
-- **Instagram Handle**: `@cash_jewellers`
+- **Brand Name**: Jewelry (stylized as JEWELRY)
 - **Instagram Profile**: [instagram.com/cash_jewellers](https://www.instagram.com/cash_jewellers/)
 - **Specialization**: Custom Made Jewellery 💎 · Appointments Only
 - **Core Offerings**:
