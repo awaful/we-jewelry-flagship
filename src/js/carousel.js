@@ -1,5 +1,5 @@
 /**
- * CASH JEWELLERS — BESPOKE CUSTOM MADE JEWELLERY
+ * JEWELRY — BESPOKE CUSTOM MADE JEWELLERY
  * 3D Marquee Kinetic Engine with Hyperbolic Spacing & Spring Physics
  */
 
@@ -20,7 +20,7 @@ document.addEventListener('DOMContentLoaded', () => {
       desc: "The quintessential atelier signature. Cast in heavy solid 14-karat yellow gold with hand-filed flat-top links, handset with microscopic VVS diamond pavé across all link faces and finished with our bespoke dual-safety iced box clasp.",
       material: "SOLID 14K / 18K YELLOW GOLD",
       stones: "VVS COLORLESS DIAMONDS",
-      ctaText: "COMMISSION PIECE — @CASH_JEWELLERS ↗"
+      ctaText: "COMMISSION PIECE — INQUIRE NOW ↗"
     },
     {
       title: "Custom 3D Bust Diamond Pendant",
