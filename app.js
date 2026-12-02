@@ -1,5 +1,5 @@
 /**
- * CASH JEWELLERS — BESPOKE CUSTOM MADE JEWELLERY
+ * JEWELRY — BESPOKE CUSTOM MADE JEWELLERY
  * Flagship Digital Experience, Dual-Depth 3D Parallax & Cinematic Motion
  */
 
